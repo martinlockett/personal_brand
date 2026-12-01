@@ -9,7 +9,7 @@ Martin Lockett's personal brand repository. It contains two things:
 - **`brand/`** — raw brand assets: the brand guide (`Brand Guide.md`), brand sheet (SVG/PNG), and ML monogram SVG.
 - **`design-system/`** — a full design system built from those brand assets: CSS tokens, React components, guideline specimen pages, and a personal-site UI kit.
 
-There is no build system, no package.json, no bundler. Everything is static HTML + vanilla CSS + JSX loaded via CDN script tags.
+Everything is static HTML + vanilla CSS + JSX; the components are bundled with esbuild (`npm run build`, see Build).
 
 ## Build
 
